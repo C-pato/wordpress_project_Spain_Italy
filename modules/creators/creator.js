@@ -1,25 +1,30 @@
-function SlideUp_card() {
+class creator {
 
-}
+    SlideUp_card() {
 
-function Zoom_card() {
+    }
 
-}
+    Zoom_card() {
+        
+    }
 
-function Shine_card() {
+    Shine_card() {
+        
+    }
 
-}
 
+    
 
+    Cursortraking_timeline() {
 
-function CursorTracking_timeline() {
+    }
 
-}
+    PopUp_timeline() {
+        
+    }
 
-function PopUp_timeline() {
-
-}
-
-function SlideUp_Timeline() {
+    SlideUp_Timeline() {
+        
+    }
 
 }
