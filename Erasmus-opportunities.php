@@ -9,3 +9,6 @@
 if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
+
+// Calls module
+require_once plugin_dir_path( __FILE__ ) . 'modules/calls/calls.php';
