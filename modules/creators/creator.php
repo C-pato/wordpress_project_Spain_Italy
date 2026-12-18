@@ -43,11 +43,11 @@ function erasmus_creators_render_page() {
     // Team members information
     $team_members = [
         [
-            'initials' => '',
-            'name'     => "",
-            'role'     => '',
-            'group'    => '',
-            'desc'     => '',
+            'initials' => 'SB',
+            'name'     => "Samuil Bryzhko",
+            'role'     => 'Leader',
+            'group'    => 'Team C',
+            'desc'     => 'Team leader responsible for coordinating team members, overseeing project progress, organising information and reviewing the Erasmus+ Creators page.',
             'image'    => ''
         ]
     ];
