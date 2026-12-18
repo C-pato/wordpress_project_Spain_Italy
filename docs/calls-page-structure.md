@@ -28,3 +28,18 @@ It has two sections, student calls and teacher calls, and each one is split in o
 
 - The filters (Viktor) can use `data-audience` and `data-status`.
 - The calls (Farhan, Azan) go inside each `.erasmus-calls__list`.
+
+**How open and past calls are separated**
+
+- Open calls: the application deadline is today or later.
+- Past calls: the application deadline has already passed.
+
+**Information visitors need to see on each call card**
+
+- Call title.
+- Destination.
+- Who it is for (student or teacher).
+- Number of available grants.
+- Application deadline.
+- Status (open or past).
+- Link to the individual call page.
